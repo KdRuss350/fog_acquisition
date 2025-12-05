@@ -1,0 +1,61 @@
+# Qt构建系统文件
+.qmake.stash
+Makefile
+Makefile.Debug
+Makefile.Release
+*.pro.user
+
+# 编译输出目录
+debug/
+release/
+build-*
+*.build/
+
+# 对象文件和中间文件
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.lib
+
+# Qt生成的UI头文件
+ui_*.h
+
+# Qt MOC文件
+moc_*.cpp
+moc_*.h
+
+# Qt资源文件
+qrc_*.cpp
+
+# Qt插件
+*.qm
+
+# IDE和编辑器文件
+.vscode/
+.history/
+*.swp
+*.swo
+*~
+
+# 打包和发布目录
+dist/
+
+# Windows批处理文件（如果需要保留build.bat，可以删除这一行）
+# build.bat
+
+# 数据文件（如果需要保留测试数据，可以删除这一行）
+SavePath/*.txt
+
+# 临时文件
+*.tmp
+*.temp
+
+# 日志文件
+*.log
+
+# 备份文件
+*.bak
+*.backup
